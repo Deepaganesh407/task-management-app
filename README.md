@@ -60,15 +60,15 @@ It helps teams and individuals manage projects, track tasks, analyze progress, a
 
 ## 📂 Project Structure
 
-projectflow/
-│
-├── index.html # Main application file
-├── styles (inline) # Modern UI & animations
-├── script (inline) # App logic & DataManager
-└── README.md
+## projectflow/
+## │
+## ├── index.html # Main application file
+## ├── styles (inline) # Modern UI & animations
+## ├── script (inline) # App logic & DataManager
+## └── README.md
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/projectflow-task-management.git
+   git clone https://github.com/Deepaganesh407/projectflow-task-management.git
 Open the project:
 
 cd projectflow-task-management
