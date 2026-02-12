@@ -1,15 +1,15 @@
 # task-management-app
 A complete project and task management web app with authentication, projects, tasks, team management, analytics, and localStorage persistence.
-# 🚀 ProjectFlow – Project & Task Management System
+#  ProjectFlow – Project & Task Management System
 
 ProjectFlow is a **feature-rich project and task management web application** built using **HTML, CSS, and Vanilla JavaScript**.  
 It helps teams and individuals manage projects, track tasks, analyze progress, and collaborate efficiently — all without a backend.
 
 ---
 
-## ✨ Key Features
+##  Key Features:
 
-### 🔐 Authentication
+###  Authentication
 - Login & Signup system
 - User roles: Admin, Manager, Member
 - Persistent sessions using `localStorage`
@@ -20,7 +20,7 @@ It helps teams and individuals manage projects, track tasks, analyze progress, a
 - Project progress tracking
 - Project-specific task boards (Kanban)
 
-### ✅ Task Management
+### Task Management
 - Create, edit, delete tasks
 - Task status workflow:
   - To Do → In Progress → In Review → Done
@@ -39,7 +39,7 @@ It helps teams and individuals manage projects, track tasks, analyze progress, a
 - Overdue task tracking
 - Visual progress indicators
 
-### 🧠 Advanced Features
+###  Advanced Features:
 - Task Flowchart visualization
 - Activity timeline
 - Notifications system
@@ -85,7 +85,7 @@ Password: password123
 Manager:
 Email: jane@example.com
 Password: password123
-🎯 Purpose of This Project
+## 🎯 Purpose of This Project
 Practice real-world JavaScript application architecture
 
 Understand CRUD operations without backend
@@ -94,14 +94,14 @@ Learn project workflow & team collaboration logic
 
 Build a portfolio-level frontend project
 
-🚧 Limitations
+## 🚧 Limitations
 Uses LocalStorage (data resets on browser clear)
 
 No real backend or database
 
 No real email invitations
 
-🔮 Future Improvements
+## Future Improvements
 Backend integration (Node.js / Django)
 
 Real authentication & JWT
@@ -112,12 +112,12 @@ Drag & drop Kanban board
 
 Export reports as PDF
 
-👤 Author
+## 👤 Author
 Deepak Ganesh
 1st Year CSE Student
-Frontend & JavaScript Enthusiast 🚀
+Frontend & JavaScript Enthusiast 
 
-📜 License
+## 📜 License
 This project is licensed under the MIT License.
 
 
