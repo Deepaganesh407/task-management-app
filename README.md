@@ -60,3 +60,65 @@ It helps teams and individuals manage projects, track tasks, analyze progress, a
 
 ## 📂 Project Structure
 
+projectflow/
+│
+├── index.html # Main application file
+├── styles (inline) # Modern UI & animations
+├── script (inline) # App logic & DataManager
+└── README.md
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/projectflow-task-management.git
+Open the project:
+
+cd projectflow-task-management
+Run the app:
+
+Simply open index.html in your browser
+(No server or installation required)
+
+🔑 Sample Login Credentials
+Admin:
+Email: john@example.com
+Password: password123
+
+Manager:
+Email: jane@example.com
+Password: password123
+🎯 Purpose of This Project
+Practice real-world JavaScript application architecture
+
+Understand CRUD operations without backend
+
+Learn project workflow & team collaboration logic
+
+Build a portfolio-level frontend project
+
+🚧 Limitations
+Uses LocalStorage (data resets on browser clear)
+
+No real backend or database
+
+No real email invitations
+
+🔮 Future Improvements
+Backend integration (Node.js / Django)
+
+Real authentication & JWT
+
+Cloud database (MongoDB / Firebase)
+
+Drag & drop Kanban board
+
+Export reports as PDF
+
+👤 Author
+Deepak Ganesh
+1st Year CSE Student
+Frontend & JavaScript Enthusiast 🚀
+
+📜 License
+This project is licensed under the MIT License.
+
+
+
